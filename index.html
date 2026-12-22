@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chuck-a-Luck | Math 105</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <header>
+      <p class="eyebrow">Math 105 Experiment</p>
+      <h1>Chuck-a-Luck</h1>
+      <p class="rules">
+        Bet <strong>1 point</strong> on a number (1–6) and roll three dice.
+        Each match wins <strong>+1</strong>; no matches lose <strong>−1</strong>.
+      </p>
+    </header>
+
+    <section class="picker">
+      <p class="label">1. Choose your number</p>
+      <div class="number-grid" id="numberGrid" role="group" aria-label="Choose a number from 1 to 6">
+        <button type="button" class="num-btn" data-num="1">1</button>
+        <button type="button" class="num-btn" data-num="2">2</button>
+        <button type="button" class="num-btn" data-num="3">3</button>
+        <button type="button" class="num-btn" data-num="4">4</button>
+        <button type="button" class="num-btn" data-num="5">5</button>
+        <button type="button" class="num-btn" data-num="6">6</button>
+      </div>
+    </section>
+
+    <section class="dice-area" aria-live="polite">
+      <div class="die" id="die1" data-value="1"></div>
+      <div class="die" id="die2" data-value="2"></div>
+      <div class="die" id="die3" data-value="3"></div>
+    </section>
+
+    <button type="button" id="rollBtn" class="roll-btn" disabled>
+      Select a number to roll
+    </button>
+
+    <section id="resultBox" class="result-box hidden" aria-live="polite">
+      <p id="resultHeadline" class="result-headline"></p>
+      <p id="resultDetail" class="result-detail"></p>
+      <p id="syncStatus" class="sync-status"></p>
+    </section>
+
+    <section class="session-stats">
+      <div class="stat">
+        <span class="stat-value" id="statRounds">0</span>
+        <span class="stat-label">Rounds</span>
+      </div>
+      <div class="stat">
+        <span class="stat-value" id="statTotal">0</span>
+        <span class="stat-label">Total Gain</span>
+      </div>
+      <div class="stat">
+        <span class="stat-value" id="statAvg">0.00</span>
+        <span class="stat-label">Your Avg</span>
+      </div>
+      <div class="stat">
+        <span class="stat-value">−0.079</span>
+        <span class="stat-label">Theory</span>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
